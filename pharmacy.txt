@@ -1,0 +1,13 @@
+code|discount_type|value|minimum|expiry|used|audience
+SENIOR10|percent|10|500|2026-12-31|no|senior
+HEALTH15|percent|15|1000|2026-12-20|no|all
+MED50|flat|50|300|2026-12-25|no|all
+CARE20|percent|20|1500|2026-11-30|no|all
+WELLNESS5|percent|5|200|2027-01-31|no|all
+PHARMA100|flat|100|2000|2027-02-15|no|all
+SENIOR20|percent|20|1000|2027-03-31|no|senior
+VITA25|flat|25|250|2026-12-15|no|all
+FAMILY12|percent|12|800|2027-04-30|no|all
+MEDICARE30|flat|30|400|2026-10-31|no|all
+HEALTHCARE8|percent|8|600|2027-05-31|no|all
+PHARM10|percent|10|350|2027-06-30|no|all
